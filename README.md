@@ -43,23 +43,6 @@ My interests lie at the intersection of backend engineering and systems programm
 
 </div>
 
-## `featured_projects`
-
-<div align="center">
-
-<a href="https://github.com/hrtsegv/gitcs">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hrtsegv&repo=gitcs&theme=tokyonight&hide_border=true" alt="gitcs repository card" />
-</a>
-
-<a href="https://github.com/hrtsegv/incache">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hrtsegv&repo=incache&theme=tokyonight&hide_border=true" alt="incache repository card" />
-</a>
-
-<a href="https://github.com/hrtsegv/watcher">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hrtsegv&repo=watcher&theme=tokyonight&hide_border=true" alt="watcher repository card" />
-</a>
-
-</div>
 
 ## `github_activity`
 
@@ -68,10 +51,6 @@ My interests lie at the intersection of backend engineering and systems programm
 <img src="https://github-readme-stats.vercel.app/api?username=hrtsegv&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub statistics" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrtsegv&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=hrtsegv&theme=tokyonight&hide_border=true" width="85%" alt="GitHub contribution streak" />
 
 </div>
 
