@@ -4,11 +4,11 @@
 
 <br/>
 
-<a href="https://github.com/hrtsegv">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
 <a href="https://www.linkedin.com/in/abdullah-alaadine/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.instagram.com/a6h.aladdin/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 </div>
@@ -35,11 +35,11 @@ My interests lie at the intersection of backend engineering and systems programm
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=go,python,js,cs&theme=dark" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=go,rust,c&theme=dark" alt="Go, Rust and C" />
 
-**Backend & Infrastructure**
+**Cloud & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=nodejs,dotnet,aws,gcp,docker,git,linux&theme=dark" alt="Backend and infrastructure technologies" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,git,linux&theme=dark" alt="AWS, GCP, Kubernetes, Docker, Git and Linux" />
 
 </div>
 
