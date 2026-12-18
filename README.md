@@ -35,7 +35,7 @@ My interests lie at the intersection of backend engineering and systems programm
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=go,rust,c&theme=dark" alt="Go, Rust and C" />
+<img src="https://skillicons.dev/icons?i=go,zig,c&theme=dark" alt="Go, Zig and C" />
 
 **Cloud & Infrastructure**
 
